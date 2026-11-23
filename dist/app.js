@@ -1,5 +1,31 @@
 // Add confirmed events as { date: 'YYYY-MM-DD', time: 'HH:mm', zh: '…', fr: '…' }.
-const events = [];
+const events = [
+  {
+    date: '2026-11-28', time: '',
+    zh: '禅茶、沙龙 · 第54期',
+    fr: 'Thé et méditation, salon · 54e rencontre',
+  },
+  {
+    date: '2026-12-05', time: '',
+    zh: '“对法与人生”沙龙 · 第55期 · 地点：Paul家',
+    fr: 'Salon « L’Abhidharma et la vie » · 55e rencontre · Chez Paul',
+  },
+  {
+    date: '2026-12-12', time: '',
+    zh: '“对法与人生”沙龙 · 第56期',
+    fr: 'Salon « L’Abhidharma et la vie » · 56e rencontre',
+  },
+  {
+    date: '2026-12-19', time: '',
+    zh: '手工活动 · DIY绘画环保购物袋',
+    fr: 'Atelier créatif · Peinture sur sacs de courses réutilisables',
+  },
+  {
+    date: '2026-12-25', time: '',
+    zh: '文艺义演 · 老人院',
+    fr: 'Spectacle solidaire en maison de retraite',
+  },
+];
 
 const byId = (id) => document.getElementById(id);
 const languageButtons = document.querySelectorAll('[data-lang]');
@@ -40,9 +66,6 @@ function formatDate(date, options) {
 }
 
 function renderAgenda() {
-  byId('selected-date').textContent = formatDate(selected, {
-    weekday: 'long', day: 'numeric', month: 'long',
-  });
   const container = byId('agenda-events');
   const scheduled = events.filter((event) => event.date === dateKey(selected))
     .sort((first, second) => first.time.localeCompare(second.time));
@@ -88,7 +111,10 @@ function renderCalendar() {
     button.type = 'button';
     button.textContent = day;
     button.dataset.date = value;
-    button.setAttribute('aria-label', formatDate(date, { dateStyle: 'full' }));
+    const dayEvents = events.filter((event) => event.date === value);
+    const dateLabel = formatDate(date, { dateStyle: 'full' });
+    button.setAttribute('aria-label', [dateLabel, ...dayEvents.map((event) => event[language])].join(' · '));
+    if (dayEvents.length) button.classList.add('has-events');
     button.setAttribute('aria-pressed', String(value === dateKey(selected)));
     if (value === dateKey(today)) button.setAttribute('aria-current', 'date');
     cells.append(button);
