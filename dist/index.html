@@ -6,44 +6,49 @@
   <meta name="theme-color" content="#F8F5E9">
   <meta name="description" content="巴黎报恩寺中法双语网站。查看寺院行事日历。">
   <title>巴黎报恩寺 · Temple Bao’en Paris</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;600;700&amp;family=Newsreader:wght@500;600&amp;family=Noto+Sans+SC:wght@400;600;700&amp;family=Noto+Serif+SC:wght@600&amp;display=swap">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap">
+  <link rel="preload" href="./assets/fonts/LXGWWenKai-Slogan.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./editorial-fonts.css?v=20261126-fonts1">
+  <link rel="stylesheet" href="./styles.css?v=20261126-fonts1">
+  <link rel="stylesheet" href="./panel-reveal.css">
+  <script src="./collage-layout-v3.js" defer></script>
+  <script src="./app.js?v=20261125-calendar1" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip" href="#main" data-copy="跳到主要内容|Aller au contenu">跳到主要内容</a>
   <header id="top">
     <div class="header-inner wrap">
       <a class="brand" href="#top" aria-label="报恩心文化协会 · Association culturelle Baoenxin">
-        <span class="brand-mark"><img src="./assets/baoen-logo.jpg" alt="" width="1280" height="1280"></span>
+        <span class="brand-mark"><img src="./assets/baoen-logo-pink.svg" alt="" width="1280" height="1280"></span>
         <span class="brand-name" lang="zh-Hans">报恩·心文化</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" data-copy="菜单|Menu">菜单</button>
       <nav id="navigation" aria-label="主导航">
         <a href="./about.html" data-copy="关于我们|Qui sommes-nous">关于我们</a>
         <details class="dropdown">
-          <summary><span data-copy="课程|Programme">课程</span><span class="chevron" aria-hidden="true"></span></summary>
+          <summary><a href="./programme.html" data-copy="课程|Programme">课程</a><span class="chevron" aria-hidden="true"></span></summary>
           <div class="dropdown-panel">
-            <a href="#abhidharma" data-copy="阿毗达磨与生活|L’Abhidharma et la vie">阿毗达磨与生活</a>
-            <a href="#chinese" data-copy="中文教学|Cours de chinois">中文教学</a>
+            <a href="./programme.html#abhidharma" data-copy="阿毗达磨与生活|L’Abhidharma et la vie">阿毗达磨与生活</a>
+            <a href="./programme.html#chinese" data-copy="中文教学|Cours de chinois">中文教学</a>
           </div>
         </details>
         <details class="dropdown">
-          <summary><span data-copy="活动|Activités">活动</span><span class="chevron" aria-hidden="true"></span></summary>
+          <summary><a href="./activities.html" data-copy="活动|Activités">活动</a><span class="chevron" aria-hidden="true"></span></summary>
           <div class="dropdown-panel">
-            <a href="#candlelight" data-copy="烛光之夜|Soirée aux bougies">烛光之夜</a>
-            <a href="#visits" data-copy="养老院探访|Visites en maison de retraite">养老院探访</a>
-            <a href="#concerts" data-copy="音乐会|Concerts">音乐会</a>
+            <a href="./activities.html#art-zen" data-copy="艺术禅|Zen et arts">艺术禅</a>
+            <a href="./activities.html#daily-zen" data-copy="生活禅|Zen au quotidien">生活禅</a>
+            <a href="./activities.html#cultural-festivals" data-copy="文化节日|Fêtes culturelles">文化节日</a>
+            <a href="./activities.html#buddhist-rituals" data-copy="佛教仪轨|Rituels bouddhistes">佛教仪轨</a>
           </div>
         </details>
         <details class="dropdown">
-          <summary><span data-copy="捐赠|Dons">捐赠</span><span class="chevron" aria-hidden="true"></span></summary>
+          <summary><a href="./donations.html" data-copy="捐赠|Dons">捐赠</a><span class="chevron" aria-hidden="true"></span></summary>
           <div class="dropdown-panel">
-            <a href="#offerings" data-copy="供养|Offrandes">供养</a>
-            <a href="#gift-shop" data-copy="礼品店|Boutique">礼品店</a>
+            <a href="./donations.html#offerings" data-copy="供养|Offrandes">供养</a>
+            <a href="./donations.html#gift-shop" data-copy="礼品店|Boutique">礼品店</a>
           </div>
         </details>
-        <a href="#contact" data-copy="联系我们|Contact">联系我们</a>
+        <a href="./contact.html" data-copy="联系我们|Contact">联系我们</a>
       </nav>
       <div class="languages" role="group" aria-label="语言 · Langue">
         <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="true">中文</button>
@@ -53,43 +58,48 @@
     </div>
   </header>
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" tabindex="0" aria-label="活动人物拼贴，可左右拖动或使用方向键浏览">
       <div class="hero-track" aria-hidden="true">
-        <img class="hero-image" src="./assets/temple-altar-dscf0603.jpg" alt="" fetchpriority="high">
-        <img class="hero-image" src="./assets/hero-meal.jpg" alt="" decoding="async">
-        <img class="hero-image" src="./assets/hero-meditation.jpg" alt="" decoding="async">
-        <img class="hero-image" src="./assets/hero-forest.jpg" alt="" decoding="async">
-        <img class="hero-image" src="./assets/hero-vegetarian-gathering.jpg" alt="" decoding="async">
-        <img class="hero-image" src="./assets/hero-flowers.jpg" alt="" decoding="async">
-      </div>
-      <div class="hero-content">
-        <h1 id="hero-title" data-copy="生命的意义，写在众生的笑脸上。|Le sens de la vie se lit dans le sourire de chaque être.">生命的意义，写在众生的笑脸上。</h1>
-        <a class="button" href="./about.html" data-copy="了解我们的故事|Découvrir notre histoire">了解我们的故事</a>
+        <div class="collage-sequence">
+          <img class="collage-cutout" src="./assets/cutouts/meal-group.webp" width="519" height="798" alt="" draggable="false" fetchpriority="high" style="--height: 70%; --lift: 18px; --layer: 2">
+          <img class="collage-cutout" src="./assets/cutouts/meditation-guest.webp" width="495" height="787" alt="" draggable="false" style="--height: 76%; --overlap: -35px; --lift: 45px; --layer: 1">
+          <img class="collage-cutout" src="./assets/cutouts/cooking-group.webp" width="966" height="774" alt="" draggable="false" style="--height: 86%; --overlap: -30px; --lift: 8px; --layer: 3">
+          <img class="collage-cutout" src="./assets/cutouts/meditation-group.webp" width="637" height="1022" alt="" draggable="false" style="--height: 83%; --overlap: -40px; --lift: 24px; --layer: 2">
+        </div>
       </div>
       <div class="hero-controls" role="group" aria-label="首图轮播">
-        <button class="hero-dot" type="button" data-hero-slide="0" aria-label="第 1 张照片" aria-current="true"></button>
-        <button class="hero-dot" type="button" data-hero-slide="1" aria-label="第 2 张照片"></button>
-        <button class="hero-dot" type="button" data-hero-slide="2" aria-label="第 3 张照片"></button>
-        <button class="hero-dot" type="button" data-hero-slide="3" aria-label="第 4 张照片"></button>
-        <button class="hero-dot" type="button" data-hero-slide="4" aria-label="第 5 张照片"></button>
-        <button class="hero-dot" type="button" data-hero-slide="5" aria-label="第 6 张照片"></button>
         <button class="hero-play" type="button" id="hero-play" aria-label="暂停轮播"></button>
       </div>
     </section>
-    <section id="calendar" class="calendar-section section">
+    <h1 id="hero-title" class="calendar-intro">
+      <span data-copy="生命的意义，|Le sens de la vie">生命的意义，</span>
+      <span data-copy="写在众生的笑脸上。|se lit dans le sourire de chaque être.">写在众生的笑脸上。</span>
+      <svg class="slogan-underline" viewBox="0 0 600 34" aria-hidden="true" focusable="false">
+        <path class="slogan-pen-path" pathLength="1" d="M2 17 C78 13 144 21 228 18 C336 14 456 20 537 17 C528 14 532 3 539 5 C549 7 546 19 537 17 C547 20 588 16 598 18"/>
+      </svg>
+    </h1>
+    <section id="calendar" class="calendar-section section" aria-labelledby="calendar-heading">
+      <div class="calendar-heading">
+        <h2 id="calendar-heading" data-copy="行事日历|Calendrier">行事日历</h2>
+        <svg class="calendar-heading-circle" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M282 74 C310 48 274 14 195 13 C111 10 32 24 14 49 C-4 75 66 91 150 89 C220 88 275 76 287 54"/>
+        </svg>
+      </div>
+      <svg width="0" height="0" class="calendar-clip-defs" aria-hidden="true" focusable="false">
+        <defs><clipPath id="calendar-photo-clip" clipPathUnits="objectBoundingBox"><path d="M.10 .07 C.30 -.02 .74 .01 .90 .15 C1 .30 .99 .65 .91 .85 C.78 1 .38 .98 .16 .92 C-.02 .82 .01 .56 .03 .35 C.04 .23 .02 .14 .10 .07 Z"/></clipPath></defs>
+      </svg>
       <div class="calendar-layout">
         <div class="calendar-card">
           <div class="month-bar">
+            <button type="button" class="round" data-month="-1" aria-label="上个月">←</button>
             <h3 id="month" aria-live="polite"></h3>
-            <div class="month-actions">
-              <button type="button" class="round" data-month="-1" aria-label="上个月">←</button>
-              <button type="button" class="round" data-month="1" aria-label="下个月">→</button>
-            </div>
+            <button type="button" class="round" data-month="1" aria-label="下个月">→</button>
           </div>
           <div class="week" id="week" aria-hidden="true"></div>
-          <div class="days" id="days"></div>
+          <div class="days" id="days" role="group" aria-label="选择日期"></div>
+          <p class="calendar-legend"><span aria-hidden="true"></span><span data-copy="有活动安排|Événement prévu">有活动安排</span></p>
         </div>
-        <div class="agenda-card" aria-live="polite">
+        <div class="agenda-card" aria-live="polite" aria-atomic="true">
           <div id="agenda-events"></div>
         </div>
       </div>

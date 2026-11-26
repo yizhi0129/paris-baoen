@@ -1,0 +1,9 @@
+/* DecorativeRibbon API: placement/size via host CSS, motion and stroke via attributes. */
+decorative-ribbon { display: block; pointer-events: none; }
+decorative-ribbon svg { display: block; width: 100%; height: 100%; overflow: hidden; }
+decorative-ribbon .decorative-ribbon--mobile { display: none; }
+decorative-ribbon path { fill: none; stroke: var(--accent); stroke-width: var(--decorative-ribbon-width, 1.8); vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; animation: decorative-ribbon-draw var(--decorative-ribbon-duration, 2500ms) cubic-bezier(.25, .1, .35, 1) both; }
+@keyframes decorative-ribbon-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  decorative-ribbon path { animation: none; stroke-dashoffset: 0; }
+}

@@ -1,0 +1,79 @@
+/* About-only editorial composition; shared navigation and the homepage are untouched. */
+@font-face {
+  font-family: "LXGW WenKai About";
+  src: url("./assets/fonts/LXGWWenKai-About.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.about-editorial {
+  --about-green: #52604B;
+  --about-title-size: 2.5rem;
+  --about-belief-size: 2rem;
+  max-width: 75rem;
+  color: var(--about-green);
+}
+.about-editorial-layout { position: relative; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); padding: 64px 0 104px; }
+.about-copy { min-width: 0; max-width: 36em; position: relative; z-index: 1; }
+.about-editorial .about-title-group { position: relative; width: fit-content; max-width: 100%; padding-bottom: 12px; margin-bottom: 56px; }
+.about-editorial h1, .about-editorial h2 { font-family: inherit; font-weight: 400; font-style: normal; font-synthesis: none; text-align: left; color: var(--about-green); }
+.about-editorial h1 { font-family: inherit; font-size: var(--about-title-size); line-height: 1.4; letter-spacing: .1em; margin: 0; }
+.about-title-ribbon { position: absolute; left: -8px; bottom: 0; display: block; width: calc(100% + 16px); height: 12px; overflow: visible; margin-top: 0; }
+.about-title-ribbon path { fill: none; stroke: var(--accent); stroke-width: 1.6px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.about-editorial .about-beliefs h2 { font-size: var(--about-belief-size); line-height: 1.6; letter-spacing: .05em; margin: 0; }
+.about-beliefs h2 > span { display: block; }
+.about-beliefs h2 > span + span { margin-left: 1em; }
+.about-editorial .about-beliefs h2 + h2 { margin-top: 32px; }
+.about-prose { max-width: 36em; margin-top: 48px; }
+.about-prose p { font-size: var(--font-size-body); font-weight: 400; line-height: 1.85; letter-spacing: .03em; text-align: left; color: var(--about-green); }
+.about-prose p + p { margin-top: 24px; }
+:root:lang(fr) .about-editorial h2 { font-family: var(--font-latin-editorial); }
+:root:lang(fr) .about-editorial h2 { letter-spacing: normal; }
+:root:lang(fr) .about-prose { max-width: min(68ch, 38em); }
+:root:lang(fr) .about-prose p { line-height: 1.7; letter-spacing: normal; }
+@media (min-width: 701px) and (max-width: 1000px) {
+  .about-editorial-layout { grid-template-columns: minmax(0, 8fr) minmax(0, 2fr); }
+}
+@media (max-width: 700px) {
+  .about-editorial { --about-title-size: 1.875rem; --about-belief-size: 1.5rem; }
+  .about-editorial-layout { display: flex; flex-direction: column; padding-block: 44px 64px; }
+  .about-copy { display: contents; }
+  .about-editorial .about-title-group { order: 0; margin-bottom: 40px; }
+  .about-beliefs { order: 1; }
+  .about-prose { order: 3; margin-top: 48px; width: 100%; }
+  .about-beliefs h2 > span + span { margin-left: .8em; }
+  .about-editorial .about-prose p { font-size: 1rem; }
+}
+
+:root:lang(fr) .about-editorial h1 { font-family: var(--font-latin-editorial); }
+
+/* Replay the original Texts reveal motion on each About page load.
+   Keyframes guarantee an initial frame even when the shared script sets
+   is-shown before the browser's first paint. Reuse the existing motion tokens. */
+.about-title-ribbon { opacity: 0; --about-reveal-delay: calc(var(--stagger-stagger) * 3); }
+.about-editorial.t-stagger.is-shown .t-stagger-line,
+.about-editorial.t-stagger.is-shown .about-title-ribbon {
+  transition: none;
+  animation: about-texts-reveal var(--stagger-dur) var(--stagger-ease) both;
+  animation-delay: calc(120ms + var(--about-reveal-delay, 0ms));
+}
+.about-beliefs h2:first-child { --about-reveal-delay: var(--stagger-stagger); }
+.about-beliefs h2 + h2 { --about-reveal-delay: calc(var(--stagger-stagger) * 2); }
+.about-prose p:first-child { --about-reveal-delay: calc(var(--stagger-stagger) * 3); }
+.about-prose p + p { --about-reveal-delay: calc(var(--stagger-stagger) * 4); }
+@keyframes about-texts-reveal {
+  from { opacity: 0; transform: translateY(var(--stagger-distance)); filter: blur(var(--stagger-blur)); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-editorial.t-stagger.is-shown .t-stagger-line,
+  .about-editorial .about-title-ribbon {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.about-editorial .about-beliefs h2 { font-family: var(--font-zh-editorial); }
+:root:lang(fr) .about-editorial .about-beliefs h2 { font-family: var(--font-latin-editorial); }

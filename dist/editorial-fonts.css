@@ -1,0 +1,16 @@
+/* Official Google Fonts sources, locally hosted. See assets/fonts/*-OFL.txt.
+   Noto Serif SC is subset locally for current content; include new text when rebuilding. */
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("./assets/fonts/NotoSerifSC-Editorial.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./assets/fonts/CormorantGaramond-Editorial.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}

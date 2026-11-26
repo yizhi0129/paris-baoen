@@ -1,0 +1,15 @@
+@font-face { font-family: "LXGW WenKai Primary"; src: url("./assets/fonts/LXGWWenKai-Primary.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+.primary-page h2 { font-family: inherit; }
+:root:lang(fr) .primary-page h2 { font-family: var(--font-latin-editorial); }
+/* Level-one pages share About's editorial layout and reveal tokens. */
+.primary-page .primary-content { margin-top: 0; }
+.primary-section { scroll-margin-top: 32px; }
+.primary-section + .primary-section { margin-top: 40px; }
+.primary-page .primary-section h2 { font-size: var(--font-size-h2); font-weight: 400; line-height: 1.6; margin-bottom: 16px; }
+.primary-page .primary-section p { margin: 0; }
+.primary-calendar-link { display: inline-block; margin: 14px 0 40px; font-size: var(--font-size-control); border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+.primary-calendar-link:hover { color: var(--accent); }
+.primary-page .primary-section:nth-of-type(1) { --about-reveal-delay: calc(var(--stagger-stagger) * 2); }
+.primary-page .primary-section:nth-of-type(2) { --about-reveal-delay: calc(var(--stagger-stagger) * 3); }
+.primary-page .primary-section:nth-of-type(3) { --about-reveal-delay: calc(var(--stagger-stagger) * 4); }
+.primary-page .primary-section:nth-of-type(4) { --about-reveal-delay: calc(var(--stagger-stagger) * 5); }
