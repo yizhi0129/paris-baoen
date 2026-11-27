@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "date": "2026-11-27",
+  "colours": {
+    "paper": "#FBFAF7",
+    "surface": "#F0EEE8",
+    "white": "#FFFFFF",
+    "ink": "#343A35",
+    "muted": "#686C64",
+    "accent": "#925240",
+    "olive": "#596450",
+    "border": "#D8D8CD",
+    "footer": "#303A33"
+  },
+  "fonts": {
+    "zhBody": "Noto Sans SC, Regular 400",
+    "zhEditorial": "Noto Serif SC, Regular 400",
+    "frBody": "Libre Baskerville, Regular 400",
+    "frEditorial": "Cormorant Garamond, Regular/Medium",
+    "logo": "原版GenSen Rounded字形的本地WOFF2子集；图案未改变"
+  },
+  "typography": {
+    "h1": "clamp(2rem,3.6vw,3.5rem)",
+    "h2": "clamp(1.5rem,2.5vw,2rem)",
+    "h3": "clamp(1.25rem,2vw,1.5rem)",
+    "body": "16–18px / 中文1.85、法文1.75",
+    "navigation": "16px；平板15px",
+    "meta": "14px；手机13px",
+    "zhLetterSpacing": ".025em"
+  },
+  "layout": {
+    "maxContentWidth": "1200px",
+    "desktopGutter": "48px each side",
+    "mobileGutter": "20px each side",
+    "header": "112px desktop / 88px mobile",
+    "hero": "full width; maximum 620px high",
+    "calendar": "two equal columns desktop, one column mobile",
+    "innerPage": "wide photographic cover, reading columns / open category rows"
+  },
+  "motion": {
+    "pageEntry": "600ms subtle fade and 10px rise",
+    "agenda": "350ms fade",
+    "video": "muted 25.083s loop; pause control; static poster for reduced motion or low data"
+  },
+  "sources": [
+    "https://www.upaya.org/",
+    "https://www.upaya.org/about/",
+    "https://www.upaya.org/live-programs/"
+  ]
+}

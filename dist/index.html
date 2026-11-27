@@ -2,24 +2,23 @@
 <html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="./assets/baoen-logo-gold.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F8F5E9">
+  <meta name="theme-color" content="#FBFAF7">
   <meta name="description" content="巴黎报恩寺中法双语网站。查看寺院行事日历。">
   <title>巴黎报恩寺 · Temple Bao’en Paris</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap">
-  <link rel="preload" href="./assets/fonts/LXGWWenKai-Slogan.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./editorial-fonts.css?v=20261126-fonts1">
-  <link rel="stylesheet" href="./styles.css?v=20261126-fonts1">
-  <link rel="stylesheet" href="./panel-reveal.css">
-  <script src="./collage-layout-v3.js" defer></script>
+  <link rel="stylesheet" href="./v2.css?v=home-flow-1">
+  <script src="./v2.js?v=home-flow-1" defer></script>
   <script src="./app.js?v=20261125-calendar1" defer></script>
 </head>
-<body class="home-page">
+<body data-design-version="2" class="home-page v2-home">
   <a class="skip" href="#main" data-copy="跳到主要内容|Aller au contenu">跳到主要内容</a>
   <header id="top">
     <div class="header-inner wrap">
       <a class="brand" href="#top" aria-label="报恩心文化协会 · Association culturelle Baoenxin">
-        <span class="brand-mark"><img src="./assets/baoen-logo-pink.svg" alt="" width="1280" height="1280"></span>
+        <span class="brand-mark"><img src="./assets/baoen-logo-gold.svg" alt="" width="1280" height="1280"></span>
         <span class="brand-name" lang="zh-Hans">报恩·心文化</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" data-copy="菜单|Menu">菜单</button>
@@ -57,33 +56,21 @@
       </div>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <section class="hero" tabindex="0" aria-label="活动人物拼贴，可左右拖动或使用方向键浏览">
-      <div class="hero-track" aria-hidden="true">
-        <div class="collage-sequence">
-          <img class="collage-cutout" src="./assets/cutouts/meal-group.webp" width="519" height="798" alt="" draggable="false" fetchpriority="high" style="--height: 70%; --lift: 18px; --layer: 2">
-          <img class="collage-cutout" src="./assets/cutouts/meditation-guest.webp" width="495" height="787" alt="" draggable="false" style="--height: 76%; --overlap: -35px; --lift: 45px; --layer: 1">
-          <img class="collage-cutout" src="./assets/cutouts/cooking-group.webp" width="966" height="774" alt="" draggable="false" style="--height: 86%; --overlap: -30px; --lift: 8px; --layer: 3">
-          <img class="collage-cutout" src="./assets/cutouts/meditation-group.webp" width="637" height="1022" alt="" draggable="false" style="--height: 83%; --overlap: -40px; --lift: 24px; --layer: 2">
-        </div>
-      </div>
-      <div class="hero-controls" role="group" aria-label="首图轮播">
-        <button class="hero-play" type="button" id="hero-play" aria-label="暂停轮播"></button>
-      </div>
+  <main id="main" class="site-main">
+    <section class="hero film-hero" aria-label="道场生活影像">
+      <img class="hero-fallback" src="./assets/v2/home-flow-poster.webp" alt="" width="1280" height="720" fetchpriority="high">
+      <video id="home-film" muted loop playsinline disablepictureinpicture disableremoteplayback tabindex="-1" preload="none" poster="./assets/v2/home-flow-poster.webp" aria-hidden="true" data-desktop="./assets/v2/home-flow-desktop.mp4" data-mobile="./assets/v2/home-flow-mobile.mp4"></video>
+      <button id="film-toggle" class="film-toggle" type="button" aria-pressed="false"><span class="film-symbol" aria-hidden="true"></span><span class="film-label">播放影像</span></button>
     </section>
     <h1 id="hero-title" class="calendar-intro">
       <span data-copy="生命的意义，|Le sens de la vie">生命的意义，</span>
       <span data-copy="写在众生的笑脸上。|se lit dans le sourire de chaque être.">写在众生的笑脸上。</span>
-      <svg class="slogan-underline" viewBox="0 0 600 34" aria-hidden="true" focusable="false">
-        <path class="slogan-pen-path" pathLength="1" d="M2 17 C78 13 144 21 228 18 C336 14 456 20 537 17 C528 14 532 3 539 5 C549 7 546 19 537 17 C547 20 588 16 598 18"/>
-      </svg>
+      
     </h1>
     <section id="calendar" class="calendar-section section" aria-labelledby="calendar-heading">
       <div class="calendar-heading">
         <h2 id="calendar-heading" data-copy="行事日历|Calendrier">行事日历</h2>
-        <svg class="calendar-heading-circle" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <path d="M282 74 C310 48 274 14 195 13 C111 10 32 24 14 49 C-4 75 66 91 150 89 C220 88 275 76 287 54"/>
-        </svg>
+        
       </div>
       <svg width="0" height="0" class="calendar-clip-defs" aria-hidden="true" focusable="false">
         <defs><clipPath id="calendar-photo-clip" clipPathUnits="objectBoundingBox"><path d="M.10 .07 C.30 -.02 .74 .01 .90 .15 C1 .30 .99 .65 .91 .85 C.78 1 .38 .98 .16 .92 C-.02 .82 .01 .56 .03 .35 C.04 .23 .02 .14 .10 .07 Z"/></clipPath></defs>
@@ -106,5 +93,6 @@
     </section>
 
   </main>
+  <footer class="site-footer"><div class="footer-inner wrap"><a class="footer-brand" href="./index.html">报恩·心文化</a><nav class="footer-navigation" aria-label="页脚导航"><a href="./about.html" data-copy="关于我们|Qui sommes-nous">关于我们</a><a href="./programme.html" data-copy="课程|Programme">课程</a><a href="./activities.html" data-copy="活动|Activités">活动</a><a href="./donations.html" data-copy="捐赠|Dons">捐赠</a><a href="./contact.html" data-copy="联系我们|Contact">联系我们</a></nav></div></footer>
 </body>
 </html>

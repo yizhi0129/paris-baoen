@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4": {
+      "sha256": "1286f260d54cdda1104c758d93be7bdb1d3e806adf6fed4cef67a5b0975f66d0",
+      "mtime_ns": 1795781309233323501
+    },
+    "/Users/yaren/Desktop/报恩寺/视频/端午视频 剪辑.mp4": {
+      "sha256": "0d40c517b7d21d8a683f77cfa7aa8ef3ea25297ef3fe9bdbf06f94365c8cfa2a",
+      "mtime_ns": 1795781053085675423
+    }
+  },
+  "segments": [
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 57,
+      "end": 61,
+      "description": "茶席手部与器物"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/端午视频 剪辑.mp4",
+      "start": 45,
+      "end": 48,
+      "description": "成人围坐交流与乐器"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 148,
+      "end": 152,
+      "description": "斟茶细节"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/端午视频 剪辑.mp4",
+      "start": 127.7,
+      "end": 129.7,
+      "description": "窗边参与者自然表情"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/端午视频 剪辑.mp4",
+      "start": 131.6,
+      "end": 134.4,
+      "description": "室内成人交流"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 194,
+      "end": 198,
+      "description": "递茶动作"
+    }
+  ],
+  "transition_seconds": 0.4166666666666667,
+  "results": {
+    "home-flow-desktop.mp4": {
+      "bytes": 2424515,
+      "frames": 429,
+      "fps": 24.0,
+      "duration": 17.875,
+      "minimum_frame_mean": 106.83830078125,
+      "loop_mean_absolute_pixel_difference": 2.10376953125
+    },
+    "home-flow-mobile.mp4": {
+      "bytes": 630349,
+      "frames": 429,
+      "fps": 24.0,
+      "duration": 17.875,
+      "minimum_frame_mean": 106.25242200328407,
+      "loop_mean_absolute_pixel_difference": 3.5568315544608646
+    }
+  },
+  "originals_unchanged": true
+}

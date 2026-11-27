@@ -34,7 +34,7 @@ const menuToggle = document.querySelector('.menu-toggle');
 const dropdowns = [...navigation.querySelectorAll('details')];
 const localizedLabels = [
   ['.hero-controls', '首图轮播', 'Diaporama d’accueil'],
-  ['nav', '主导航', 'Navigation principale'],
+  ['#navigation', '主导航', 'Navigation principale'],
   ['#days', '选择日期', 'Choisir une date'],
   ['[data-month="-1"]', '上个月', 'Mois précédent'],
   ['[data-month="1"]', '下个月', 'Mois suivant'],
@@ -56,7 +56,7 @@ let month = monthStart(selected);
 let language = 'zh';
 
 try {
-  if (localStorage.getItem('baoen-language') === 'fr') language = 'fr';
+  if (localStorage.getItem('baoen-v2-language') === 'fr') language = 'fr';
 } catch {
   // Language switching also works when browser storage is unavailable.
 }
@@ -270,7 +270,7 @@ for (const button of languageButtons) {
   button.addEventListener('click', () => {
     language = button.dataset.lang;
     try {
-      localStorage.setItem('baoen-language', language);
+      localStorage.setItem('baoen-v2-language', language);
     } catch {
       // The current selection is still available for this page.
     }
