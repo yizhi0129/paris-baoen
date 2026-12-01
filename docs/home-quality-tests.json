@@ -1,0 +1,58 @@
+[
+  {
+    "width": 1440,
+    "video": {
+      "source": "http://127.0.0.1:8767/assets/v2/home-quality-desktop.mp4",
+      "duration": 18.083333,
+      "controls": false,
+      "muted": true
+    },
+    "passed": [
+      "autoplay",
+      "native loop",
+      "passive click",
+      "keyboard pause/resume",
+      "white calendar",
+      "bilingual",
+      "calendar dates",
+      "no overflow",
+      "no page errors"
+    ]
+  },
+  {
+    "width": 390,
+    "video": {
+      "source": "http://127.0.0.1:8767/assets/v2/home-quality-mobile.mp4",
+      "duration": 18.083333,
+      "controls": false,
+      "muted": true
+    },
+    "passed": [
+      "autoplay",
+      "native loop",
+      "passive click",
+      "keyboard pause/resume",
+      "white calendar",
+      "bilingual",
+      "calendar dates",
+      "no overflow",
+      "no page errors"
+    ]
+  },
+  {
+    "fallback": "reduced",
+    "passed": true
+  },
+  {
+    "fallback": "save-data",
+    "passed": true
+  },
+  {
+    "fallback": "blocked",
+    "passed": true
+  },
+  {
+    "fallback": "failed",
+    "passed": true
+  }
+]

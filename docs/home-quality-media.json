@@ -1,0 +1,64 @@
+{
+  "sources": {
+    "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4": {
+      "sha256": "1286f260d54cdda1104c758d93be7bdb1d3e806adf6fed4cef67a5b0975f66d0",
+      "mtime_ns": 1795781309233323501
+    },
+    "/Users/yaren/Desktop/报恩寺/视频/端午视频 剪辑.mp4": {
+      "sha256": "0d40c517b7d21d8a683f77cfa7aa8ef3ea25297ef3fe9bdbf06f94365c8cfa2a",
+      "mtime_ns": 1795781053085675423
+    }
+  },
+  "segments": [
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 57,
+      "end": 61,
+      "description": "保留：茶席手部与器物"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 119,
+      "end": 122.5,
+      "description": "替换：自然光下分茶与茶席"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 148,
+      "end": 152,
+      "description": "保留：斟茶细节"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 232,
+      "end": 236,
+      "description": "替换：自然饮茶与人物侧面"
+    },
+    {
+      "source": "/Users/yaren/Desktop/报恩寺/视频/禅茶会 第一期.mp4",
+      "start": 194,
+      "end": 198,
+      "description": "保留：递茶动作"
+    }
+  ],
+  "transition_seconds": 0.4166666666666667,
+  "results": {
+    "home-quality-desktop.mp4": {
+      "bytes": 1767211,
+      "frames": 434,
+      "fps": 24.0,
+      "duration": 18.083333333333332,
+      "minimum_frame_mean": 129.81296115451389,
+      "loop_mean_absolute_pixel_difference": 2.0473231336805555
+    },
+    "home-quality-mobile.mp4": {
+      "bytes": 480829,
+      "frames": 434,
+      "fps": 24.0,
+      "duration": 18.083333333333332,
+      "minimum_frame_mean": 130.06237570698778,
+      "loop_mean_absolute_pixel_difference": 3.4133757525998907
+    }
+  },
+  "originals_unchanged": true
+}
